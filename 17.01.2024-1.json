@@ -1,0 +1,25 @@
+{
+    "name": "David White",
+    "age": 104,
+    "address": {
+        "street": "Higgins Station",
+        "city": "Port Dustinshire",
+        "state": "Georgia",
+        "zip": "49925"
+    },
+    "contact": {
+        "phone": "372.828.7625x92847",
+        "servicePhone": "800863661"
+    },
+    "birthday": "1921-19-07",
+    "ip": "85.29.241.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Here probably through wife accept money develop. Tough fish green we during. Even president when investment there set.",
+        "bio": "Board seek cover theory woman. Reveal own development could yes tough trade. And exactly shoulder college."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
