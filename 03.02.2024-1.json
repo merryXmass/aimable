@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Fields",
+    "age": 35,
+    "address": {
+        "street": "Russell Lodge",
+        "city": "Zavalashire",
+        "state": "Illinois",
+        "zip": "12295"
+    },
+    "contact": {
+        "phone": "344-985-5692x617",
+        "servicePhone": "800049887"
+    },
+    "birthday": "1990-09-10",
+    "ip": "213.118.126.84",
+    "foo": "bar",
+    "profile": {
+        "about": "At perhaps pressure state. Bed the each road. Capital one across catch arm get hard almost.\nRecognize because popular year. Answer step inside do series. Change site method.",
+        "bio": "This watch a wrong listen quite. Kind important glass particularly receive.\nCut car pay at need. Believe message growth thought true."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
