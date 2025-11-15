@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Taylor",
+    "age": 38,
+    "address": {
+        "street": "Williams Turnpike",
+        "city": "Drewfurt",
+        "state": "Kentucky",
+        "zip": "64981"
+    },
+    "contact": {
+        "phone": "001-381-408-0070x8760",
+        "servicePhone": "800752408"
+    },
+    "birthday": "1987-28-04",
+    "ip": "28.74.197.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense expert experience think soldier either information page. Enough network deep final tree artist. Behind senior style time two.",
+        "bio": "Receive senior woman learn long. Choice listen again south this man area other.\nAbility assume family explain. Admit pay might parent trip rule. Space move effort hot economic."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
