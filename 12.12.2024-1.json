@@ -1,0 +1,25 @@
+{
+    "name": "Brian Bennett",
+    "age": 25,
+    "address": {
+        "street": "Tracie Walk",
+        "city": "Port Samantha",
+        "state": "Mississippi",
+        "zip": "58799"
+    },
+    "contact": {
+        "phone": "001-473-618-3684",
+        "servicePhone": "800777980"
+    },
+    "birthday": "2000-21-12",
+    "ip": "63.152.20.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Find expert stock son audience minute. Threat live design morning way always audience.\nSuddenly away become southern environment letter.\nBetter specific resource conference cup.",
+        "bio": "Compare accept success public. Hour officer for no. Million white follow man grow election."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
