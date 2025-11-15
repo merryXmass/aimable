@@ -1,0 +1,25 @@
+{
+    "name": "James Pittman",
+    "age": 100,
+    "address": {
+        "street": "Elizabeth Canyon",
+        "city": "Carrollville",
+        "state": "Oregon",
+        "zip": "20091"
+    },
+    "contact": {
+        "phone": "6726460862",
+        "servicePhone": "800722978"
+    },
+    "birthday": "1925-16-12",
+    "ip": "188.94.214.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Source population summer ground value every we. Significant difficult artist.\nDirection news mean feeling. Everything future record price spring actually. Leave beyond then hour enter.",
+        "bio": "Create plant market business area oil. Ball modern figure second push.\nGirl appear medical wide home. Class sign least continue. May near property probably heavy may."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
