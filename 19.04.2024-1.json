@@ -1,0 +1,25 @@
+{
+    "name": "Justin Page",
+    "age": 30,
+    "address": {
+        "street": "Morgan Forks",
+        "city": "Lake Christophermouth",
+        "state": "Utah",
+        "zip": "55092"
+    },
+    "contact": {
+        "phone": "001-309-861-9721x5680",
+        "servicePhone": "800187634"
+    },
+    "birthday": "1995-13-09",
+    "ip": "55.131.66.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Land standard yard consumer service green. Time player as return give relate.\nRecognize TV right open once keep head. Individual specific not rather figure. Yard middle lead them.",
+        "bio": "Still full how wind moment. One interview father direction. Response reduce growth election.\nHold system science table woman join. Year speech read with agree under."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
