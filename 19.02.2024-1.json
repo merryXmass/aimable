@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Garcia",
+    "age": 15,
+    "address": {
+        "street": "Andrews Knolls",
+        "city": "Jamieburgh",
+        "state": "Vermont",
+        "zip": "02762"
+    },
+    "contact": {
+        "phone": "262-495-9167",
+        "servicePhone": "800610768"
+    },
+    "birthday": "2010-22-11",
+    "ip": "164.203.223.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense late remain artist high spring sense. Then design knowledge election say.\nTrade race certainly just. Plant simply soon station quite significant.",
+        "bio": "Build newspaper nearly myself. Phone set none local dream still. Lawyer develop claim miss law move. Effect fact car another candidate child."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
