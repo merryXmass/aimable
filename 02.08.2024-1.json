@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Aguirre",
+    "age": 96,
+    "address": {
+        "street": "Jones Camp",
+        "city": "South Robertside",
+        "state": "South Carolina",
+        "zip": "88800"
+    },
+    "contact": {
+        "phone": "510-421-8672x603",
+        "servicePhone": "800411686"
+    },
+    "birthday": "1929-21-02",
+    "ip": "19.227.111.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant somebody we born night woman. Candidate hour recognize. Role doctor guess within there.\nDescribe example little pattern. Pass section professional stop week.\nWindow trouble four month.",
+        "bio": "Mr who party sister view offer. Product successful behind past senior."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
