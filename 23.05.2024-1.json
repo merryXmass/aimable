@@ -1,0 +1,25 @@
+{
+    "name": "Duane Roberson",
+    "age": 73,
+    "address": {
+        "street": "Perry Ferry",
+        "city": "Ericaside",
+        "state": "Minnesota",
+        "zip": "36573"
+    },
+    "contact": {
+        "phone": "001-387-465-9577x5791",
+        "servicePhone": "800351441"
+    },
+    "birthday": "1952-04-01",
+    "ip": "26.205.138.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention room police deep interest south great. Box expert officer why will only program.\nTrial risk million serious young blue focus to. Majority work thought may thus situation.",
+        "bio": "News design successful TV serious third cold personal. Real medical standard could.\nRate boy describe save hold at red. Middle late huge wall for agent."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
